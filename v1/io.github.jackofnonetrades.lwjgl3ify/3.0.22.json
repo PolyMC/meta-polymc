@@ -1,0 +1,2867 @@
+{
+    "+jvmArgs": [
+        "-Dfile.encoding=UTF-8",
+        "-Djava.system.class.loader=com.gtnewhorizons.retrofuturabootstrap.RfbSystemClassLoader",
+        "--enable-native-access",
+        "ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.io=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang.invoke=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang.ref=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang.reflect=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.net.spi=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.net=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio.channels=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio.charset=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio.file=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.text=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.chrono=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.format=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.temporal=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.zone=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.concurrent.atomic=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.concurrent.locks=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.jar=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.zip=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.loader=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.misc=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.ref=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.reflect=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/sun.nio.ch=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/com.sun.imageio.plugins.png=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/sun.awt.image=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/sun.awt=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/sun.lwawt.macosx=ALL-UNNAMED",
+        "--add-opens",
+        "java.sql.rowset/javax.sql.rowset.serial=ALL-UNNAMED",
+        "--add-opens",
+        "jdk.dynalink/jdk.dynalink.beans=ALL-UNNAMED",
+        "--add-opens",
+        "jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED,java.naming",
+        "-Dmulti3ify.modUrl=https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.22/lwjgl3ify-3.0.22.jar",
+        "-Dmulti3ify.modSha256=01a5a1cffeae7064c1c39564b2ada80212b6b19768bd54563fe6e4b4d651e05b",
+        "-Dmulti3ify.delegate=com.gtnewhorizons.retrofuturabootstrap.MainStartOnFirstThread"
+    ],
+    "+traits": [
+        "FirstThreadOnMacOS"
+    ],
+    "+tweakers": [
+        "cpw.mods.fml.common.launcher.FMLTweaker"
+    ],
+    "compatibleJavaMajors": [
+        17,
+        21,
+        25,
+        26
+    ],
+    "compatibleJavaName": "java-runtime-epsilon",
+    "formatVersion": 1,
+    "libraries": [
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0a796914d1c8a55b4da9f4a8856dd9623375d8bb",
+                    "size": 15966,
+                    "url": "https://libraries.minecraft.net/com/mojang/netty/1.8.8/netty-1.8.8.jar"
+                }
+            },
+            "name": "com.mojang:netty:1.8.8"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0807ae355ee63583becd7ea60e76aab1532bb42e",
+                    "size": 353818,
+                    "url": "https://libraries.minecraft.net/com/mojang/realms/1.3.5/realms-1.3.5.jar"
+                }
+            },
+            "name": "com.mojang:realms:1.3.5"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "18f4247ff4572a074444572cee34647c43e7c9c7",
+                    "size": 589512,
+                    "url": "https://libraries.minecraft.net/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.jar"
+                }
+            },
+            "name": "org.apache.httpcomponents:httpclient:4.3.3"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f6f66e966c70a83ffbdb6f17a0919eaf7c8aca7f",
+                    "size": 62050,
+                    "url": "https://libraries.minecraft.net/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar"
+                }
+            },
+            "name": "commons-logging:commons-logging:1.1.3"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "31fbbff1ddbf98f3aa7377c94d33b0447c646b6e",
+                    "size": 282269,
+                    "url": "https://libraries.minecraft.net/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar"
+                }
+            },
+            "name": "org.apache.httpcomponents:httpcore:4.3.2"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a0ae4f51da409fa0c20fa0ca59e6bbc9413ae71d",
+                    "size": 289881,
+                    "url": "https://libraries.minecraft.net/java3d/vecmath/1.3.1/vecmath-1.3.1.jar"
+                }
+            },
+            "name": "java3d:vecmath:1.3.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "42ccaf4761f0dfdfa805c9e340d99a755907e2dd",
+                    "size": 2523218,
+                    "url": "https://libraries.minecraft.net/net/sf/trove4j/trove4j/3.0.3/trove4j-3.0.3.jar"
+                }
+            },
+            "name": "net.sf.trove4j:trove4j:3.0.3"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "63d216a9311cca6be337c1e458e587f99d382b84",
+                    "size": 1634692,
+                    "url": "https://libraries.minecraft.net/com/ibm/icu/icu4j-core-mojang/51.2/icu4j-core-mojang-51.2.jar"
+                }
+            },
+            "name": "com.ibm.icu:icu4j-core-mojang:51.2"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "6065cc95c661255349c1d0756657be17c29a4fd3",
+                    "size": 61311,
+                    "url": "https://libraries.minecraft.net/net/sf/jopt-simple/jopt-simple/4.5/jopt-simple-4.5.jar"
+                }
+            },
+            "name": "net.sf.jopt-simple:jopt-simple:4.5"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c73b5636faf089d9f00e8732a829577de25237ee",
+                    "size": 103871,
+                    "url": "https://libraries.minecraft.net/com/paulscode/codecjorbis/20101023/codecjorbis-20101023.jar"
+                }
+            },
+            "name": "com.paulscode:codecjorbis:20101023"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "12f031cfe88fef5c1dd36c563c0a3a69bd7261da",
+                    "size": 5618,
+                    "url": "https://libraries.minecraft.net/com/paulscode/codecwav/20101023/codecwav-20101023.jar"
+                }
+            },
+            "name": "com.paulscode:codecwav:20101023"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "5c5e304366f75f9eaa2e8cca546a1fb6109348b3",
+                    "size": 21679,
+                    "url": "https://libraries.minecraft.net/com/paulscode/libraryjavasound/20101123/libraryjavasound-20101123.jar"
+                }
+            },
+            "name": "com.paulscode:libraryjavasound:20101123"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "73e80d0794c39665aec3f62eee88ca91676674ef",
+                    "size": 18981,
+                    "url": "https://libraries.minecraft.net/com/paulscode/librarylwjglopenal/20100824/librarylwjglopenal-20100824.jar"
+                }
+            },
+            "name": "com.paulscode:librarylwjglopenal:20100824"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "419c05fe9be71f792b2d76cfc9b67f1ed0fec7f6",
+                    "size": 65020,
+                    "url": "https://libraries.minecraft.net/com/paulscode/soundsystem/20120107/soundsystem-20120107.jar"
+                }
+            },
+            "name": "com.paulscode:soundsystem:20120107"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9e50bd52ffe257a0e2cd8d971688d6ce7d174325",
+                    "size": 1452995,
+                    "url": "https://libraries.minecraft.net/io/netty/netty-all/4.0.10.Final/netty-all-4.0.10.Final.jar"
+                }
+            },
+            "name": "io.netty:netty-all:4.0.10.Final"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ed727a8d9f247e2050281cb083f1c77b09dcb5cd",
+                    "size": 2172168,
+                    "url": "https://libraries.minecraft.net/com/google/guava/guava/15.0/guava-15.0.jar"
+                }
+            },
+            "name": "com.google.guava:guava:15.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9ce04e34240f674bc72680f8b843b1457383161a",
+                    "size": 263965,
+                    "url": "https://libraries.minecraft.net/commons-codec/commons-codec/1.9/commons-codec-1.9.jar"
+                }
+            },
+            "name": "commons-codec:commons-codec:1.9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b3add478d4382b78ea20b1671390a858002feb6c",
+                    "size": 283367,
+                    "url": "https://libraries.minecraft.net/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar"
+                }
+            },
+            "name": "com.google.code.gson:gson:2.10.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "aefba0d5b53fbcb70860bc8046ab95d5854c07a5",
+                    "size": 64412,
+                    "url": "https://libraries.minecraft.net/com/mojang/authlib/1.5.21/authlib-1.5.21.jar"
+                }
+            },
+            "name": "com.mojang:authlib:1.5.21"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b61eaf2e64d8b0277e188262a8b771bbfa1502b3",
+                    "size": 107347,
+                    "url": "https://files.prismlauncher.org/maven/org/apache/logging/log4j/log4j-api/2.0-beta9-fixed/log4j-api-2.0-beta9-fixed.jar"
+                }
+            },
+            "name": "org.apache.logging.log4j:log4j-api:2.0-beta9-fixed"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "677991ea2d7426f76309a73739cecf609679492c",
+                    "size": 677588,
+                    "url": "https://files.prismlauncher.org/maven/org/apache/logging/log4j/log4j-core/2.0-beta9-fixed/log4j-core-2.0-beta9-fixed.jar"
+                }
+            },
+            "name": "org.apache.logging.log4j:log4j-core:2.0-beta9-fixed"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1f55f009c61637c10c0acfb8b5ffc600f30044b4",
+                    "size": 52315,
+                    "url": "https://libraries.minecraft.net/tv/twitch/twitch/5.16/twitch-5.16.jar"
+                }
+            },
+            "name": "tv.twitch:twitch:5.16"
+        },
+        {
+            "downloads": {
+                "classifiers": {
+                    "natives-osx": {
+                        "sha1": "62503ee712766cf77f97252e5902786fd834b8c5",
+                        "size": 418331,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-platform/5.16/twitch-platform-5.16-natives-osx.jar"
+                    },
+                    "natives-windows-32": {
+                        "sha1": "7c6affe439099806a4f552da14c42f9d643d8b23",
+                        "size": 386792,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-platform/5.16/twitch-platform-5.16-natives-windows-32.jar"
+                    },
+                    "natives-windows-64": {
+                        "sha1": "39d0c3d363735b4785598e0e7fbf8297c706a9f9",
+                        "size": 463390,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-platform/5.16/twitch-platform-5.16-natives-windows-64.jar"
+                    }
+                }
+            },
+            "extract": {
+                "exclude": [
+                    "META-INF/"
+                ]
+            },
+            "name": "tv.twitch:twitch-platform:5.16",
+            "natives": {
+                "linux": "natives-linux",
+                "osx": "natives-osx",
+                "windows": "natives-windows-${arch}"
+            },
+            "rules": [
+                {
+                    "action": "allow"
+                },
+                {
+                    "action": "disallow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "classifiers": {
+                    "natives-windows-32": {
+                        "sha1": "18215140f010c05b9f86ef6f0f8871954d2ccebf",
+                        "size": 5654047,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-external-platform/4.5/twitch-external-platform-4.5-natives-windows-32.jar"
+                    },
+                    "natives-windows-64": {
+                        "sha1": "c3cde57891b935d41b6680a9c5e1502eeab76d86",
+                        "size": 7457619,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-external-platform/4.5/twitch-external-platform-4.5-natives-windows-64.jar"
+                    }
+                }
+            },
+            "extract": {
+                "exclude": [
+                    "META-INF/"
+                ]
+            },
+            "name": "tv.twitch:twitch-external-platform:4.5",
+            "natives": {
+                "windows": "natives-windows-${arch}"
+            },
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "classifiers": {
+                    "natives-linux": {
+                        "sha1": "7ff832a6eb9ab6a767f1ade2b548092d0fa64795",
+                        "size": 10362,
+                        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar"
+                    },
+                    "natives-linux-arm32": {
+                        "sha1": "f3c455b71c5146acb5f8a9513247fc06db182fd5",
+                        "size": 4521,
+                        "url": "https://github.com/theofficialgman/lwjgl3-binaries-arm32/raw/lwjgl-2.9.4/jinput-platform-2.0.5-natives-linux.jar"
+                    },
+                    "natives-linux-arm64": {
+                        "sha1": "42b388ccb7c63cec4e9f24f4dddef33325f8b212",
+                        "size": 10932,
+                        "url": "https://github.com/theofficialgman/lwjgl3-binaries-arm64/raw/lwjgl-2.9.4/jinput-platform-2.0.5-natives-linux.jar"
+                    },
+                    "natives-osx": {
+                        "sha1": "53f9c919f34d2ca9de8c51fc4e1e8282029a9232",
+                        "size": 12186,
+                        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar"
+                    },
+                    "natives-osx-arm64": {
+                        "sha1": "5189eb40db3087fb11ca063b68fa4f4c20b199dd",
+                        "size": 10031,
+                        "url": "https://github.com/r58Playz/jinput-m1/raw/main/plugins/OSX/bin/jinput-platform-2.0.5.jar"
+                    },
+                    "natives-windows": {
+                        "sha1": "385ee093e01f587f30ee1c8a2ee7d408fd732e16",
+                        "size": 155179,
+                        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar"
+                    }
+                }
+            },
+            "extract": {
+                "exclude": [
+                    "META-INF/"
+                ]
+            },
+            "name": "net.java.jinput:jinput-platform:2.0.5",
+            "natives": {
+                "linux": "natives-linux",
+                "linux-arm32": "natives-linux-arm32",
+                "linux-arm64": "natives-linux-arm64",
+                "osx": "natives-osx",
+                "osx-arm64": "natives-osx-arm64",
+                "windows": "natives-windows"
+            }
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "39c7796b469a600f72380316f6b1f11db6c2c7c4",
+                    "size": 208338,
+                    "url": "https://libraries.minecraft.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar"
+                }
+            },
+            "name": "net.java.jinput:jinput:2.0.5"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e12fe1fda814bd348c1579329c86943d2cd3c6a6",
+                    "size": 7508,
+                    "url": "https://libraries.minecraft.net/net/java/jutils/jutils/1.0.0/jutils-1.0.0.jar"
+                }
+            },
+            "name": "net.java.jutils:jutils:1.0.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "22802a1c9a7f1cf3133feed25c747f1bfe80ef5a",
+                    "size": 1243329,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "780248022f26b1b0fa3dc0fb7dc64aaf2a50a651",
+                    "size": 1082836,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f22457fb251a3cc5a501a3d6d3852b17f7e27e68",
+                    "size": 1323180,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e84273cf8e8c72ac078d6728bc3bf39b0d596002",
+                    "size": 1583568,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b5a027024a4cebc6316e91887f78b56958d8b34a",
+                    "size": 1400986,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b99f4a39347caa3d75d3ad657d4faa8a146c64e7",
+                    "size": 1096998,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f0055bf10f00e1691758cb52be030819769582db",
+                    "size": 1204369,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "714646022d5de539be3c4d9cee0c6d82fbb837a0",
+                    "size": 1023522,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0b71ddb130f3abbbeafe6b42546f7cb1d7bfb1e2",
+                    "size": 976403,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "446861e3119718d8c374d227c4a382ba41a3676f",
+                    "size": 1166470,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c9e15ae191ff39024367690a29b54ef3772d59b7",
+                    "size": 464461,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-freetype/3.4.2-SNAPSHOT/lwjgl-freetype-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "5d0941b76a99fecfbe591cf2427aaf369bc16234",
+                    "size": 370221,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-harfbuzz/3.4.2-SNAPSHOT/lwjgl-harfbuzz-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-harfbuzz:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c782cedb52fe3086826b2a9b3f70b599cb7b072c",
+                    "size": 160313,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a9c5b93b338292354de1e61d9428192b32118968",
+                    "size": 187446,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0b3593c92da62bf064b402a70ec5fe6269b5f286",
+                    "size": 235945,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9c3465a65e99db6304780b0153740f795584000e",
+                    "size": 281987,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3ac9befc2df394cc5d3cf1a7c92071516d632fb5",
+                    "size": 223983,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a2aed13dc19b57ddccbbe3e02fcd6e8a2896524e",
+                    "size": 136046,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "5de9a437f9c10bf9ba0a14b934c95aa039574864",
+                    "size": 146215,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2dfe3f8ea52d5fb0a09f4b72fb18c662054f8e81",
+                    "size": 157529,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9ed7b6f740223fac693dc9c55e3ca2732e12ab3c",
+                    "size": 151261,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4b82ac6109f4d181571d508636edbd9657d79d81",
+                    "size": 184481,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c972126f16606d8bc05b58e8d9646dfaaae5863d",
+                    "size": 47851,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-jemalloc/3.4.2-SNAPSHOT/lwjgl-jemalloc-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "048e2efd5ec5b270df268766d8a70101692d510e",
+                    "size": 103710,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1f0ef0a6e7b804bdf63768346a74a1bd9dc53a9f",
+                    "size": 94625,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4b24459ee33f24e47cac76a9999b9fb483243266",
+                    "size": 121554,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "64d9ceaaaa07263585a6855ae3b32c69e335d273",
+                    "size": 140593,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2d4be9959db5b476a96e299b4a9a8f394c22640f",
+                    "size": 129244,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "792368df0f6b0d5802fb9ae049c32ecb06ef68c6",
+                    "size": 53095,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "7abcf641abade3d67fcf1d65ac25ecfb65e3dada",
+                    "size": 78395,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0dd8375d800de28a93ec4a104e94052b479facc0",
+                    "size": 148867,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a3f20d5682513b3fa7a1bb753e3cc5b473829065",
+                    "size": 150385,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4ee6fbf0d27e0502a1e7329311ea07a7cc5c923d",
+                    "size": 177819,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fa3c4b655f3108d427e69d6da659cae64ce8a943",
+                    "size": 212286,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "278743d5ae2aaf70930523f16d2342e996839e55",
+                    "size": 175815,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "34e23a30e71c5569932169367737a418b1e75d12",
+                    "size": 217775,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1553994b7de061efd9e5fb216fe38e69c980c75c",
+                    "size": 264367,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "69be847193c8e32a424ecd6714a979af4b0beb5f",
+                    "size": 219521,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d10115669acaeb849f03a9c7de7821e02326488f",
+                    "size": 154300,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1e530ffe1ea4073be25addb03089cece2388890e",
+                    "size": 211058,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1145bc2cd4d3d81743bc8eda257b433713d839f6",
+                    "size": 188773,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fba58636698723321d89b06e22420fd3339ea04d",
+                    "size": 192697,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "35c86e2f316d52f7cf1ec85f571d0567e049e82c",
+                    "size": 234064,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ce2f0d52f57f1650c4b7f03796cc2cfbfd4cc234",
+                    "size": 499675,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-nuklear/3.4.2-SNAPSHOT/lwjgl-nuklear-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0d25f90c169aefec64fb83bd5588cb85bb558fb5",
+                    "size": 851199,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "8aedfdba372d7d6c5a56d993f5ccf6ea18784e61",
+                    "size": 798260,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "53e4c966ba4405084f85b1c7361d270f36aed939",
+                    "size": 865382,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "56a4b5d11d2c5e30e90d8e0168dfa6536526f5f9",
+                    "size": 973315,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3ea4d78d954630d983edce160bbb8eaa05101b5e",
+                    "size": 1156679,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b7395d422c26ad67a8b344b775982e02eb1c3082",
+                    "size": 630958,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f00830e95f3453b2db50a956d6becf34fe80fe2b",
+                    "size": 685937,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "afe2c293c545965cf5abeaa73bbdf0866bb18737",
+                    "size": 897650,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1a5ebe899069d136ecb8105ccfec448b227cdb4d",
+                    "size": 917718,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fca52e46f2777b00b9f2eeedc4cd3c979ccab6a3",
+                    "size": 992836,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3f78f2b0f9c5e16d757c6eee3eb4adb5865b98f1",
+                    "size": 154586,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-openal/3.4.2-SNAPSHOT/lwjgl-openal-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "cf0552dfb57220f9defd8f8138f0908895a86a5f",
+                    "size": 83085,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2537d586ab744d9dffea54b6992c5cbbe3f110f2",
+                    "size": 59355,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1c8e26a51ab3eb0ea8e78918906c65294266f956",
+                    "size": 80867,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d1980ddf39f4f3e3e203edfa31ae3b30a4e0008b",
+                    "size": 87962,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d21e626d37908b73a5bf76a4d7b1d8e50e690a7d",
+                    "size": 82259,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3c7fe7db1786ec6d96a16ef02ced372d0f03a559",
+                    "size": 43564,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ca639b99c83ac08bcd4b70dcd77d6d4cd6d358e7",
+                    "size": 55008,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c0cb728a53994975bdf889cb51784376233936ec",
+                    "size": 84853,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b47d630af29bdca1798374d805d30ec75c168f25",
+                    "size": 90667,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d2c079cb78ba290a3e9b4dfddb6d179b7fa92ffe",
+                    "size": 98298,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a5c00da071682d6393741a47967ff1a2da60be8b",
+                    "size": 953655,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-opengl/3.4.2-SNAPSHOT/lwjgl-opengl-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "799fd85d2f60697d306311c9fb448bba74eaa186",
+                    "size": 1252584,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0b879c00356ef6d17fcce7710fd5af12e79de548",
+                    "size": 1175365,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "58a3233842c1933e5d24d37d5245e60b22f7356e",
+                    "size": 1450287,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1a3071b0dce652b3a1687798dffde2e02c1e09bb",
+                    "size": 1521327,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "18deae4c2335d895499f31249058d9d61fdbe118",
+                    "size": 1658312,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3d2d145f07abf32ff82b42ae3ee53ac9d05e0c79",
+                    "size": 970291,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "926911ef7f9c5ee276d44277b1d0f62fc328489f",
+                    "size": 1115418,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "8074bbb33621c0162bc4344c8bfd4207577fccd2",
+                    "size": 1098210,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e96b8092965b7a2d1558faf1df770df689a41e0e",
+                    "size": 1069597,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a2e50283d9801a1627a71c233a7b5e3804ed07fe",
+                    "size": 1236480,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "6a48360552e2a1365ebe0d3aef624af5f48eaca0",
+                    "size": 983570,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-sdl/3.4.2-SNAPSHOT/lwjgl-sdl-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0e4d22c3aeefbe754f701d162ee67614087f0ec7",
+                    "size": 53022,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3d0f890579e98ff88869ea174287dcb52a5e0f32",
+                    "size": 46359,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "40c09811d10d924021ecfb9d3a94012ea73e740f",
+                    "size": 58068,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "70945bb5ddb12ac3b2b6ed5b7638941096a35e15",
+                    "size": 69845,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "82c7e45cd95dc4bcf83717c047d50c41f2e22ca7",
+                    "size": 64490,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9901c22ea01705b463f8fbf1ccd0cb7b3376675e",
+                    "size": 73574,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d61cbac51997a5451ee630c0a5cab6436b515c4f",
+                    "size": 80415,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c84441e54c94a310c298e4444bb800e8663763a1",
+                    "size": 94768,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e554c8ae79ccc52de824482637cf8c25db87b5f4",
+                    "size": 100555,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4707eab507698b1fdca58d16fb375619dc583a93",
+                    "size": 108805,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "699d5be10787eb928d0927229ac93570e95f9f28",
+                    "size": 120675,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-spng/3.4.2-SNAPSHOT/lwjgl-spng-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b27156c11c5a3954cc9660ff254d9cf47f6b24a7",
+                    "size": 225740,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "df89b9abe8a6c399fc51545a6b865e2dae45bd38",
+                    "size": 197488,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9243cd01625b11a747ec8f62a2e23220d595b8c2",
+                    "size": 259011,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "7e2700ad06336c0f7e40118c1d1069ad82d2a4e1",
+                    "size": 336438,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "141ab460a80491c060dc49750599d4df93b3a4e5",
+                    "size": 286524,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2389ab8b9bc16ff0637ecf8b5a1129380142e400",
+                    "size": 185788,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0d05e605fe1382c85b0a625329050fbdfbb16108",
+                    "size": 218488,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "129f851736804d2050699447cfaf21df01a260fd",
+                    "size": 241179,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d6fece84b147d4158090c9328d421352512b96f9",
+                    "size": 254391,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "466c07b35332158b67f7b11efeaa906b763c5c1b",
+                    "size": 293088,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2dc2f22cc0c18eafad4ee3f1a5b037160d4f6194",
+                    "size": 142903,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-stb/3.4.2-SNAPSHOT/lwjgl-stb-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3cf36132f73d35fe8ef68e66fbe00154466e8ed7",
+                    "size": 40599,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e75cd0dadcf68bc2904f9ec69c7e4c53620b193d",
+                    "size": 49915,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "01fc3598183721c6c3df1577832188e6b861e109",
+                    "size": 45358,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1d86c27c80bc7583070ab040cebd216135b41c11",
+                    "size": 56670,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "287f93947f193c9c27b6a27e8a6728a7e460a682",
+                    "size": 45112,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e4c6732be6aeab494a7968f39f798ce1cfc47195",
+                    "size": 34377,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ad432066ae6aa7bf0e40390fe4469bf451235e42",
+                    "size": 37163,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9b9b3145fb100c4a2de6ce5d46c4037041ccd636",
+                    "size": 114054,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "44bc2e0485acfa64651d29949962b6e39dc7b45c",
+                    "size": 113397,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c494f9dcb06c944fcddbf60be920194c2e0fff3f",
+                    "size": 131233,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1e66755eb8803564b864baa1c04de9243a1800c1",
+                    "size": 15941,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-tinyfd/3.4.2-SNAPSHOT/lwjgl-tinyfd-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f79c88d32d8f3ad89afe90add5273a861dc2b716",
+                    "size": 290700,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-freebsd:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1a36cfa5c1c97db46aa50d715eb68562f22afbf2",
+                    "size": 278186,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux-arm32:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "7e2ed769a743541c220c22769383d37dd0f8e6c1",
+                    "size": 312220,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ca23a4b8e87993977759e3881f099d0a938860ad",
+                    "size": 386553,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux-ppc64le:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "cb4075d15d0d50f8d5961ea2170cda1a86de536d",
+                    "size": 349185,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "614d5dd9db5edf34f3e2d1e1fc2b8782aa1aeda4",
+                    "size": 254913,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-macos-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "db17d113474c7949f95b38a568d8518fc17f7992",
+                    "size": 337233,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-macos:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a15499860dcdd6742d54a2cb9699cf559b6d710e",
+                    "size": 236863,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-windows-arm64:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c49e2c73e47980d791bfd74581a5d00114c434b0",
+                    "size": 228911,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-windows-x86:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "93e0023dd3dabbd23da2258a2966b91ca0ffd72e",
+                    "size": 261534,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-windows:3.4.2-20260602.093430-9",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "01e1f88de54cfe41b5e72bf96b19751c3ddd6377",
+                    "size": 88627,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl-zstd/3.4.2-SNAPSHOT/lwjgl-zstd-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b20d9b65a5aa0c7d00d3c878e9ce8f3a313f3d88",
+                    "size": 1216268,
+                    "url": "https://nexus.gtnewhorizons.com/repository/central-sonatype-snapshots/org/lwjgl/lwjgl/3.4.2-SNAPSHOT/lwjgl-3.4.2-20260602.093430-9.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl:3.4.2-20260602.093430-9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a4d0dfc32b23ef5364df0da5338aa27f2f7d2ebb",
+                    "size": 7907170,
+                    "url": "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.22/lwjgl3ify-3.0.22-forgePatches.jar"
+                }
+            },
+            "name": "com.github.GTNewHorizons:lwjgl3ify:3.0.22:forgePatches"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "25fd97f72beca728112256938e03e8105b1b78cc",
+                    "size": 3018833,
+                    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-universal.jar"
+                }
+            },
+            "name": "net.minecraftforge:forge:1.7.10-10.13.4.1614-1.7.10:universal"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ed62e9fc709ca0f2ff1a3220daa8b70a2870078e",
+                    "size": 2514991,
+                    "url": "https://maven.minecraftforge.net/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.jar"
+                }
+            },
+            "name": "com.typesafe.akka:akka-actor_2.11:2.3.3"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f771f71fdae3df231bcd54d5ca2d57f0bf93f467",
+                    "size": 219554,
+                    "url": "https://maven.minecraftforge.net/com/typesafe/config/1.2.1/config-1.2.1.jar"
+                }
+            },
+            "name": "com.typesafe:config:1.2.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "dfa8bc42b181d5b9f1a5dd147f8ae308b893eb6f",
+                    "size": 58018,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar"
+                }
+            },
+            "name": "org.scala-lang:scala-actors-migration_2.11:1.1.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "56ea2e6c025e0821f28d73ca271218b8dd04926a",
+                    "size": 13449765,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/scala-compiler/2.11.1/scala-compiler-2.11.1.jar"
+                }
+            },
+            "name": "org.scala-lang:scala-compiler:2.11.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0e517c53a7e9acd6b1668c5a35eccbaa3bab9aac",
+                    "size": 25365,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/plugins/scala-continuations-library_2.11/1.0.2/scala-continuations-library_2.11-1.0.2.jar"
+                }
+            },
+            "name": "org.scala-lang.plugins:scala-continuations-library_2.11:1.0.2"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f361a3283452c57fa30c1ee69448995de23c60f7",
+                    "size": 206575,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/plugins/scala-continuations-plugin_2.11.1/1.0.2/scala-continuations-plugin_2.11.1-1.0.2.jar"
+                }
+            },
+            "name": "org.scala-lang.plugins:scala-continuations-plugin_2.11.1:1.0.2"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0e11da23da3eabab9f4777b9220e60d44c1aab6a",
+                    "size": 5538130,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/scala-library/2.11.1/scala-library-2.11.1.jar"
+                }
+            },
+            "name": "org.scala-lang:scala-library:2.11.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f05d7345bf5a58924f2837c6c1f4d73a938e1ff0",
+                    "size": 419701,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar"
+                }
+            },
+            "name": "org.scala-lang:scala-parser-combinators_2.11:1.0.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "6580347e61cc7f8e802941e7fde40fa83b8badeb",
+                    "size": 4372892,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/scala-reflect/2.11.1/scala-reflect-2.11.1.jar"
+                }
+            },
+            "name": "org.scala-lang:scala-reflect:2.11.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b1cdd92bd47b1e1837139c1c53020e86bb9112ae",
+                    "size": 726500,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar"
+                }
+            },
+            "name": "org.scala-lang:scala-swing_2.11:1.0.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "7a80ec00aec122fba7cd4e0d4cdd87ff7e4cb6d0",
+                    "size": 648679,
+                    "url": "https://maven.minecraftforge.net/org/scala-lang/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar"
+                }
+            },
+            "name": "org.scala-lang:scala-xml_2.11:1.0.2"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "",
+                    "size": 0,
+                    "url": "https://libraries.minecraft.net/lzma/lzma/0.0.1/lzma-0.0.1.jar"
+                }
+            },
+            "name": "lzma:lzma:0.0.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9c6ef172e8de35fd8d4d8783e4821e57cdef7445",
+                    "size": 2243036,
+                    "url": "https://libraries.minecraft.net/com/google/guava/guava/17.0/guava-17.0.jar"
+                }
+            },
+            "name": "com.google.guava:guava:17.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "36e8b5d975f034341c268acf42af69c74f0204e0",
+                    "size": 5518,
+                    "url": "https://meta.polymc.org/v1/maven/io/github/jackofnonetrades/multi3ify-bootstrap/010cd78fa19cce95/multi3ify-bootstrap-010cd78fa19cce95.jar"
+                }
+            },
+            "name": "io.github.jackofnonetrades:multi3ify-bootstrap:010cd78fa19cce95"
+        }
+    ],
+    "mainClass": "io.github.jackofnonetrades.multi3ify.Bootstrap",
+    "name": "lwjgl3ify",
+    "order": 5,
+    "releaseTime": "2026-06-02T17:19:44+00:00",
+    "requires": [
+        {
+            "equals": "1.7.10",
+            "uid": "net.minecraft"
+        }
+    ],
+    "type": "release",
+    "uid": "io.github.jackofnonetrades.lwjgl3ify",
+    "version": "3.0.22",
+    "volatile": true
+}

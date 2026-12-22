@@ -1,0 +1,2781 @@
+{
+    "+jvmArgs": [
+        "-Dfile.encoding=UTF-8",
+        "-Djava.system.class.loader=com.gtnewhorizons.retrofuturabootstrap.RfbSystemClassLoader",
+        "--enable-native-access",
+        "ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.io=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang.invoke=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang.ref=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang.reflect=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.lang=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.net.spi=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.net=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio.channels=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio.charset=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio.file=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.nio=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.text=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.chrono=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.format=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.temporal=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time.zone=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.time=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.concurrent.atomic=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.concurrent.locks=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.jar=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util.zip=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/java.util=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.loader=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.misc=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.ref=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/jdk.internal.reflect=ALL-UNNAMED",
+        "--add-opens",
+        "java.base/sun.nio.ch=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/com.sun.imageio.plugins.png=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/sun.awt.image=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/sun.awt=ALL-UNNAMED",
+        "--add-opens",
+        "java.desktop/sun.lwawt.macosx=ALL-UNNAMED",
+        "--add-opens",
+        "java.sql.rowset/javax.sql.rowset.serial=ALL-UNNAMED",
+        "--add-opens",
+        "jdk.dynalink/jdk.dynalink.beans=ALL-UNNAMED",
+        "--add-opens",
+        "jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED,java.naming",
+        "-Dmulti3ify.modUrl=https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.8/lwjgl3ify-3.0.8.jar",
+        "-Dmulti3ify.modSha256=aed47c6391464e0f4acff672c89266cbcc96227142f3c9d33b7dfaaaa7cde892",
+        "-Dmulti3ify.delegate=com.gtnewhorizons.retrofuturabootstrap.MainStartOnFirstThread"
+    ],
+    "+traits": [
+        "FirstThreadOnMacOS"
+    ],
+    "+tweakers": [
+        "cpw.mods.fml.common.launcher.FMLTweaker"
+    ],
+    "compatibleJavaMajors": [
+        17,
+        21,
+        25,
+        26
+    ],
+    "compatibleJavaName": "java-runtime-epsilon",
+    "formatVersion": 1,
+    "libraries": [
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0a796914d1c8a55b4da9f4a8856dd9623375d8bb",
+                    "size": 15966,
+                    "url": "https://libraries.minecraft.net/com/mojang/netty/1.8.8/netty-1.8.8.jar"
+                }
+            },
+            "name": "com.mojang:netty:1.8.8"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0807ae355ee63583becd7ea60e76aab1532bb42e",
+                    "size": 353818,
+                    "url": "https://libraries.minecraft.net/com/mojang/realms/1.3.5/realms-1.3.5.jar"
+                }
+            },
+            "name": "com.mojang:realms:1.3.5"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "18f4247ff4572a074444572cee34647c43e7c9c7",
+                    "size": 589512,
+                    "url": "https://libraries.minecraft.net/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.jar"
+                }
+            },
+            "name": "org.apache.httpcomponents:httpclient:4.3.3"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f6f66e966c70a83ffbdb6f17a0919eaf7c8aca7f",
+                    "size": 62050,
+                    "url": "https://libraries.minecraft.net/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar"
+                }
+            },
+            "name": "commons-logging:commons-logging:1.1.3"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "31fbbff1ddbf98f3aa7377c94d33b0447c646b6e",
+                    "size": 282269,
+                    "url": "https://libraries.minecraft.net/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar"
+                }
+            },
+            "name": "org.apache.httpcomponents:httpcore:4.3.2"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a0ae4f51da409fa0c20fa0ca59e6bbc9413ae71d",
+                    "size": 289881,
+                    "url": "https://libraries.minecraft.net/java3d/vecmath/1.3.1/vecmath-1.3.1.jar"
+                }
+            },
+            "name": "java3d:vecmath:1.3.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "42ccaf4761f0dfdfa805c9e340d99a755907e2dd",
+                    "size": 2523218,
+                    "url": "https://libraries.minecraft.net/net/sf/trove4j/trove4j/3.0.3/trove4j-3.0.3.jar"
+                }
+            },
+            "name": "net.sf.trove4j:trove4j:3.0.3"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "63d216a9311cca6be337c1e458e587f99d382b84",
+                    "size": 1634692,
+                    "url": "https://libraries.minecraft.net/com/ibm/icu/icu4j-core-mojang/51.2/icu4j-core-mojang-51.2.jar"
+                }
+            },
+            "name": "com.ibm.icu:icu4j-core-mojang:51.2"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "6065cc95c661255349c1d0756657be17c29a4fd3",
+                    "size": 61311,
+                    "url": "https://libraries.minecraft.net/net/sf/jopt-simple/jopt-simple/4.5/jopt-simple-4.5.jar"
+                }
+            },
+            "name": "net.sf.jopt-simple:jopt-simple:4.5"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c73b5636faf089d9f00e8732a829577de25237ee",
+                    "size": 103871,
+                    "url": "https://libraries.minecraft.net/com/paulscode/codecjorbis/20101023/codecjorbis-20101023.jar"
+                }
+            },
+            "name": "com.paulscode:codecjorbis:20101023"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "12f031cfe88fef5c1dd36c563c0a3a69bd7261da",
+                    "size": 5618,
+                    "url": "https://libraries.minecraft.net/com/paulscode/codecwav/20101023/codecwav-20101023.jar"
+                }
+            },
+            "name": "com.paulscode:codecwav:20101023"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "5c5e304366f75f9eaa2e8cca546a1fb6109348b3",
+                    "size": 21679,
+                    "url": "https://libraries.minecraft.net/com/paulscode/libraryjavasound/20101123/libraryjavasound-20101123.jar"
+                }
+            },
+            "name": "com.paulscode:libraryjavasound:20101123"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "73e80d0794c39665aec3f62eee88ca91676674ef",
+                    "size": 18981,
+                    "url": "https://libraries.minecraft.net/com/paulscode/librarylwjglopenal/20100824/librarylwjglopenal-20100824.jar"
+                }
+            },
+            "name": "com.paulscode:librarylwjglopenal:20100824"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "419c05fe9be71f792b2d76cfc9b67f1ed0fec7f6",
+                    "size": 65020,
+                    "url": "https://libraries.minecraft.net/com/paulscode/soundsystem/20120107/soundsystem-20120107.jar"
+                }
+            },
+            "name": "com.paulscode:soundsystem:20120107"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9e50bd52ffe257a0e2cd8d971688d6ce7d174325",
+                    "size": 1452995,
+                    "url": "https://libraries.minecraft.net/io/netty/netty-all/4.0.10.Final/netty-all-4.0.10.Final.jar"
+                }
+            },
+            "name": "io.netty:netty-all:4.0.10.Final"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ed727a8d9f247e2050281cb083f1c77b09dcb5cd",
+                    "size": 2172168,
+                    "url": "https://libraries.minecraft.net/com/google/guava/guava/15.0/guava-15.0.jar"
+                }
+            },
+            "name": "com.google.guava:guava:15.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9ce04e34240f674bc72680f8b843b1457383161a",
+                    "size": 263965,
+                    "url": "https://libraries.minecraft.net/commons-codec/commons-codec/1.9/commons-codec-1.9.jar"
+                }
+            },
+            "name": "commons-codec:commons-codec:1.9"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b3add478d4382b78ea20b1671390a858002feb6c",
+                    "size": 283367,
+                    "url": "https://libraries.minecraft.net/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar"
+                }
+            },
+            "name": "com.google.code.gson:gson:2.10.1"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "aefba0d5b53fbcb70860bc8046ab95d5854c07a5",
+                    "size": 64412,
+                    "url": "https://libraries.minecraft.net/com/mojang/authlib/1.5.21/authlib-1.5.21.jar"
+                }
+            },
+            "name": "com.mojang:authlib:1.5.21"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b61eaf2e64d8b0277e188262a8b771bbfa1502b3",
+                    "size": 107347,
+                    "url": "https://files.prismlauncher.org/maven/org/apache/logging/log4j/log4j-api/2.0-beta9-fixed/log4j-api-2.0-beta9-fixed.jar"
+                }
+            },
+            "name": "org.apache.logging.log4j:log4j-api:2.0-beta9-fixed"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "677991ea2d7426f76309a73739cecf609679492c",
+                    "size": 677588,
+                    "url": "https://files.prismlauncher.org/maven/org/apache/logging/log4j/log4j-core/2.0-beta9-fixed/log4j-core-2.0-beta9-fixed.jar"
+                }
+            },
+            "name": "org.apache.logging.log4j:log4j-core:2.0-beta9-fixed"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1f55f009c61637c10c0acfb8b5ffc600f30044b4",
+                    "size": 52315,
+                    "url": "https://libraries.minecraft.net/tv/twitch/twitch/5.16/twitch-5.16.jar"
+                }
+            },
+            "name": "tv.twitch:twitch:5.16"
+        },
+        {
+            "downloads": {
+                "classifiers": {
+                    "natives-osx": {
+                        "sha1": "62503ee712766cf77f97252e5902786fd834b8c5",
+                        "size": 418331,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-platform/5.16/twitch-platform-5.16-natives-osx.jar"
+                    },
+                    "natives-windows-32": {
+                        "sha1": "7c6affe439099806a4f552da14c42f9d643d8b23",
+                        "size": 386792,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-platform/5.16/twitch-platform-5.16-natives-windows-32.jar"
+                    },
+                    "natives-windows-64": {
+                        "sha1": "39d0c3d363735b4785598e0e7fbf8297c706a9f9",
+                        "size": 463390,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-platform/5.16/twitch-platform-5.16-natives-windows-64.jar"
+                    }
+                }
+            },
+            "extract": {
+                "exclude": [
+                    "META-INF/"
+                ]
+            },
+            "name": "tv.twitch:twitch-platform:5.16",
+            "natives": {
+                "linux": "natives-linux",
+                "osx": "natives-osx",
+                "windows": "natives-windows-${arch}"
+            },
+            "rules": [
+                {
+                    "action": "allow"
+                },
+                {
+                    "action": "disallow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "classifiers": {
+                    "natives-windows-32": {
+                        "sha1": "18215140f010c05b9f86ef6f0f8871954d2ccebf",
+                        "size": 5654047,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-external-platform/4.5/twitch-external-platform-4.5-natives-windows-32.jar"
+                    },
+                    "natives-windows-64": {
+                        "sha1": "c3cde57891b935d41b6680a9c5e1502eeab76d86",
+                        "size": 7457619,
+                        "url": "https://libraries.minecraft.net/tv/twitch/twitch-external-platform/4.5/twitch-external-platform-4.5-natives-windows-64.jar"
+                    }
+                }
+            },
+            "extract": {
+                "exclude": [
+                    "META-INF/"
+                ]
+            },
+            "name": "tv.twitch:twitch-external-platform:4.5",
+            "natives": {
+                "windows": "natives-windows-${arch}"
+            },
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "classifiers": {
+                    "natives-linux": {
+                        "sha1": "7ff832a6eb9ab6a767f1ade2b548092d0fa64795",
+                        "size": 10362,
+                        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar"
+                    },
+                    "natives-linux-arm32": {
+                        "sha1": "f3c455b71c5146acb5f8a9513247fc06db182fd5",
+                        "size": 4521,
+                        "url": "https://github.com/theofficialgman/lwjgl3-binaries-arm32/raw/lwjgl-2.9.4/jinput-platform-2.0.5-natives-linux.jar"
+                    },
+                    "natives-linux-arm64": {
+                        "sha1": "42b388ccb7c63cec4e9f24f4dddef33325f8b212",
+                        "size": 10932,
+                        "url": "https://github.com/theofficialgman/lwjgl3-binaries-arm64/raw/lwjgl-2.9.4/jinput-platform-2.0.5-natives-linux.jar"
+                    },
+                    "natives-osx": {
+                        "sha1": "53f9c919f34d2ca9de8c51fc4e1e8282029a9232",
+                        "size": 12186,
+                        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar"
+                    },
+                    "natives-osx-arm64": {
+                        "sha1": "5189eb40db3087fb11ca063b68fa4f4c20b199dd",
+                        "size": 10031,
+                        "url": "https://github.com/r58Playz/jinput-m1/raw/main/plugins/OSX/bin/jinput-platform-2.0.5.jar"
+                    },
+                    "natives-windows": {
+                        "sha1": "385ee093e01f587f30ee1c8a2ee7d408fd732e16",
+                        "size": 155179,
+                        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar"
+                    }
+                }
+            },
+            "extract": {
+                "exclude": [
+                    "META-INF/"
+                ]
+            },
+            "name": "net.java.jinput:jinput-platform:2.0.5",
+            "natives": {
+                "linux": "natives-linux",
+                "linux-arm32": "natives-linux-arm32",
+                "linux-arm64": "natives-linux-arm64",
+                "osx": "natives-osx",
+                "osx-arm64": "natives-osx-arm64",
+                "windows": "natives-windows"
+            }
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "39c7796b469a600f72380316f6b1f11db6c2c7c4",
+                    "size": 208338,
+                    "url": "https://libraries.minecraft.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar"
+                }
+            },
+            "name": "net.java.jinput:jinput:2.0.5"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e12fe1fda814bd348c1579329c86943d2cd3c6a6",
+                    "size": 7508,
+                    "url": "https://libraries.minecraft.net/net/java/jutils/jutils/1.0.0/jutils-1.0.0.jar"
+                }
+            },
+            "name": "net.java.jutils:jutils:1.0.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "098f2bef28c1c05461e4d2b43ad053af49ebf3f4",
+                    "size": 1215672,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a2d7a9007ebdc6e1b3bf9bf303d195e06ecd0ac9",
+                    "size": 1071985,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ff05245cb0379b8444fd2aa4b2e8d42d935aa81a",
+                    "size": 1308475,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f730b89f117ccbc453fc54b6c2d513f2b00ce24f",
+                    "size": 1573948,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "138f4c28f9c77f1c006a661fc61b140132dfc5d3",
+                    "size": 1391644,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "469eb235dd3f14c723cdecb4d3002519be33aae5",
+                    "size": 1071378,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0bf6d7db40b1a64dd6e28f50457bd8fb9f10ab92",
+                    "size": 1179955,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a70c0d38689164b645cdb758183317b31902a5d7",
+                    "size": 988111,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4f5da08743d9d8ea5db773f99cc8d8eb9130cab7",
+                    "size": 929200,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1c208760f215d24463c7fc4bfcfdd900fe172208",
+                    "size": 1078792,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "98d320dfbb0991d5a3eefac702a60a2b0efc534c",
+                    "size": 464345,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-freetype/3.4.0/lwjgl-freetype-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-freetype:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "be0a83c4db2a4338de1435387dbacdc29e0d752f",
+                    "size": 314002,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-harfbuzz/3.4.0/lwjgl-harfbuzz-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-harfbuzz:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "44b117ad54fea43df17790333597d9877dd255d1",
+                    "size": 159421,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "151b3c22316b832cf93bff0721831cb80c6c8a8b",
+                    "size": 189078,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f052dce475ea72777a44983039fd4bef7d54e686",
+                    "size": 238732,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "635e12d2a51ad6ee3bd33f2f7f41b6ffd011cbee",
+                    "size": 283780,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "83d1f918a75daa30470e1d461e53c2e31f3cebaf",
+                    "size": 226749,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "5b00d4417927e5d1443dd06b188b976240b23000",
+                    "size": 136457,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e55abc12ed8d529d821aa399e6e9e93763a796f3",
+                    "size": 145741,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e3095198219961e9454961b6bd081ff3ba6d949a",
+                    "size": 161498,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "86d40ff8056eb120bd773469ec3b79127684c8db",
+                    "size": 150155,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3e56710729dfd1d3861cfa1fa5b7646e5d4a3c66",
+                    "size": 185272,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d6cd10e9db2e969cb876d4710bb98631f93c0935",
+                    "size": 47875,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.0/lwjgl-jemalloc-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-jemalloc:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4abddd36dea6ee3b61c1e9eb87663c3f74eae560",
+                    "size": 102281,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "86d81541461150d30d587053fdd529a0d0209080",
+                    "size": 93655,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3982eb2cc99f48a1adf1a981804f3a1afbe5691e",
+                    "size": 120632,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9f76a6b74e6274e41dac6320804c1d624a86bb00",
+                    "size": 139329,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0dd278b9fb054ec4fca53b3e49c67f4ff26b82c4",
+                    "size": 127749,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "416aa822485e7e877ac542e315a820d28f50b32a",
+                    "size": 52273,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "de0814d1d5b233eb9a25d07424e7880817094451",
+                    "size": 77265,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e60a82d956e15f4114baf449c24ce15083e9b548",
+                    "size": 148458,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "327dc424ac0fe6949dfca1e59717a93a313d943a",
+                    "size": 148569,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "93e881238b992ab309c3d58d60976586b3dfe810",
+                    "size": 172700,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "162a933d342cbc048375fa58d9b4acb6c106fa76",
+                    "size": 212795,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "cc05a26a419bfc8f50b156d6ffac8e7eb4b83a78",
+                    "size": 176284,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1b70a2a8a4c7ae5d01f20f6a883079a361a3f4d7",
+                    "size": 217787,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0c7198716e25a11356bd0e9744f42a350f3dbee0",
+                    "size": 264775,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4d3ce2cbe2538d0199bb1f3dc351038220e9fa60",
+                    "size": 220197,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "35e155c3aebe3b566511a91c503a4b92d38cfba8",
+                    "size": 154638,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "394de0625f8006f6fd3ddad6a24d912937845200",
+                    "size": 211332,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "06435da843778a26fbef09c99f601028443c22c6",
+                    "size": 178319,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9fec9e1568c799468ac7de78bcc937f96d9e394c",
+                    "size": 181163,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c50d22b1f4cf743d6a46ce8ce5c57b43733ff707",
+                    "size": 218913,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "21e9ff01d44a80c2da96ff15bbd87fc93317b692",
+                    "size": 498702,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-nuklear/3.4.0/lwjgl-nuklear-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-nuklear:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4021ba8d8ab06c9d06a66b159c9ba718bf044262",
+                    "size": 826045,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3a765a93558ddee3c67a12a4877c8652047cfc78",
+                    "size": 773099,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fffce34325dce7f1963ea87174dbbb1af2938c9d",
+                    "size": 836535,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e2dc94456a74894be2b9c675284d9a1933b98230",
+                    "size": 941760,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d3920fb7abdb4414ef2232652be0c266db0c1d56",
+                    "size": 971880,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "041daf3d1fc4d3d52ef77f24537e196c59b43731",
+                    "size": 611044,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b8ae2e160262f8a70c91ef60d5c1f870b2d79701",
+                    "size": 660885,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c61d8e49149d79318c7662989bd2e36a34466fd1",
+                    "size": 729893,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f9249983bb899dbad39b212e9c321b1f9745aa78",
+                    "size": 717734,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "89db5313d51ee27485ba2e96c1d2f3fca55cd1e5",
+                    "size": 773903,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "84d61bc4367e21a567fcc4ee9efefd1e11b3cd05",
+                    "size": 153921,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-openal/3.4.0/lwjgl-openal-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-openal:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "80deb4e834e82f4c2dbbd23af1305ae87fa9ac03",
+                    "size": 81742,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "6d219e56b961e36e9e318ca3e5363f45bfa72245",
+                    "size": 58547,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "ba4f380f61242db4bb708aece01793453a05d4fc",
+                    "size": 79755,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2b29777d116d698b363b79eb5100c5fb9dd3712e",
+                    "size": 86207,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b812e19721d2f0656cc4cb665d22d7a001acfd11",
+                    "size": 81199,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fb1636c9c8824b639ff51757136c73fbc1efe741",
+                    "size": 42900,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4ca0f553caf201a22e16c95a2049a6759bde01f2",
+                    "size": 54112,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "642450bde2d6a670a355873e8f38865f9cf5e66b",
+                    "size": 84552,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "7cacf7e378d48179786c81afb3707160d88e8585",
+                    "size": 88969,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "e8443b8558d12ccffb16248ebfe0d670d3bfdb29",
+                    "size": 97608,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "5947ab24b5dbe93a9e011ac4fd5f8f14dfb138c2",
+                    "size": 937660,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-opengl/3.4.0/lwjgl-opengl-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-opengl:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "65a4375d0e204263b1a885f7d62267cd4376031e",
+                    "size": 1239269,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b59513455202189edadbfc79cda703bb258d4175",
+                    "size": 1164098,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0a0dbe00f619771d77f735a1c8a847500160d191",
+                    "size": 1432366,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a7d6fca26ee53f8beb6e38860763600284b19e7b",
+                    "size": 1504853,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f997a2adb2a6445f82ae7009d6a1d49486e7d5f1",
+                    "size": 1633114,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f22afa4037c75c84cdc0551e0417c065c19717c4",
+                    "size": 962005,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "814c33a774d45bde2a57e780bb960946cdbc233f",
+                    "size": 1102323,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fc43743335bee9d6a48be279ed7e01bddc548da7",
+                    "size": 1101848,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0852c5eddb0a5f4ffd6775dc4e91ffc848b9e14e",
+                    "size": 1054862,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "00b5664f9ba1e42ef1260c089143ca7ee9f4dd3e",
+                    "size": 1219420,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "82000cb52ce5fede90cd1b0f10f16d01b3c79cca",
+                    "size": 983357,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-sdl/3.4.0/lwjgl-sdl-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-sdl:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "91691a2f626dd5ef9b7b16172a036ee25acbe705",
+                    "size": 52928,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "5b24773552578952438fa49f936f99f1510d2b3c",
+                    "size": 46346,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "991e53bf3e1516d3c0e78e585fe0cdbb8dd4cfef",
+                    "size": 58035,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "f7f2f17a0d053468f504dccd944664458fbf3229",
+                    "size": 69836,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2503ccb67815dbb511a8e346f866bf0af1cf5632",
+                    "size": 64381,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "47ebdfa2b60eb02fc29266389219c77e189b922b",
+                    "size": 73564,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "632d7a2668c1b3f346d1a5a7c384fd8e31374f87",
+                    "size": 80406,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "d6cc321b7bb745210111b7c7b9960d2bf1d6e1df",
+                    "size": 96716,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "736bdc2824f330f067c5d1e9273a820aa6293f71",
+                    "size": 99468,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fea898fbf4fca7402725c86593e9170eb4cc8e4b",
+                    "size": 106171,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c44a0f680cc5e40a6cd4520ff59b45e012be8dc7",
+                    "size": 120662,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-spng/3.4.0/lwjgl-spng-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-spng:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "86223fbd5694622bfb2f48a2d4314e5f736bbda1",
+                    "size": 224823,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c962464cf0ec5c15bf3d5928ccd32a2db14080d7",
+                    "size": 197295,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "c060ec3197316f457d1ef12d763de5607c423a66",
+                    "size": 259120,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3580ec973575970fcd598b3c96d22546d3c5f556",
+                    "size": 336031,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "fbd8b32630bc6ea496c6b4f6990587b42dd4e0e5",
+                    "size": 285928,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "35f50c96e75c2a016948df059404dd240e6456b3",
+                    "size": 185546,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3fe78272014d8d197617e111a0ead5f6ed00fa25",
+                    "size": 217617,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "538e6ea574f76bd6faabb01a91fe2a7108621c21",
+                    "size": 243536,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "b979947c5cac0498a842f6f53573d9ef36951508",
+                    "size": 251855,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "bcac98b40b53b1b35c4ac3d1a3e1802b12e4c5a6",
+                    "size": 283354,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "8bd174a85c684943b6a90281c30cd1037d1faee0",
+                    "size": 142924,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-stb/3.4.0/lwjgl-stb-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-stb:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "de460005fd9ae722df847094ef1b52195cc0410e",
+                    "size": 40471,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "37ef75c3d03b793128db94677c72e76acebcafff",
+                    "size": 49904,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "590c5f77eab10b548eaa910569bbc8e5cc857083",
+                    "size": 45435,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "8d6ba612ffcc64519db946c1d3556dbcf79e4b56",
+                    "size": 56661,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "4d8e925b13eb620b9afaa15d8760bd62cf3bc036",
+                    "size": 45107,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "da89363e5fa4fc65532b20ffa03399ed50cf3700",
+                    "size": 34367,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "411bfae89f2ab71f329d01fcdd7f16a276a13cc9",
+                    "size": 37154,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "03de65b4c8f7ab672f28bedad32615d1c7a58058",
+                    "size": 113773,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "824b800b13a21208c5b57f702f0fbe93ae44d5de",
+                    "size": 112517,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "9a37abb5bd7b7a4964e8615cbaa1d3156c856fd1",
+                    "size": 129056,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "3792fae0eeed31c63623bc0bccec1dc70cd2f2b4",
+                    "size": 15932,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.0/lwjgl-tinyfd-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-tinyfd:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "94e5ce02bbba804a79dbef60c9d379f01dee542f",
+                    "size": 290608,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-freebsd.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-freebsd:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "freebsd"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "7e475941a81fad560207e04af3d68cca6a27ba4b",
+                    "size": 278172,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-linux-arm32.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux-arm32:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm32"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a532cdf5a962f154b8b81481cccfac1545e8cf6d",
+                    "size": 311483,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-linux-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "52f1b2337c7efebe79d7959004f4e4dd94876da4",
+                    "size": 386539,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-linux-ppc64le.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux-ppc64le:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux-ppc64le"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "216650948e9ddda80756ec378425f17ddae62061",
+                    "size": 348822,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-linux.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-linux:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "linux"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "93efa092bcfaf657103dbc34f773b1161fe42714",
+                    "size": 254904,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-macos-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-macos-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "386e939d29b5f4ae8e6d519e655f0a765f40ac0a",
+                    "size": 337226,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-macos.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-macos:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "osx"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "0ceb465c3cc56e85f1ca9b50e1b2931b314f807b",
+                    "size": 242942,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-windows-arm64.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-windows-arm64:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                },
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows-arm64"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "67c64665ab350ac35e0366a683b0a55e805900ec",
+                    "size": 232878,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-windows-x86.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-windows-x86:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "60c75d3172761ec77c709e86977c84bcd11cefd9",
+                    "size": 268664,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0-natives-windows.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd-natives-windows:3.4.0",
+            "rules": [
+                {
+                    "action": "allow",
+                    "os": {
+                        "name": "windows"
+                    }
+                }
+            ]
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "2d6561d17ac9211930077b2a3c6aac84c878d1a1",
+                    "size": 88595,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl-zstd/3.4.0/lwjgl-zstd-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl-zstd:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "201de49386cbba233b36eca434ce9e56345a5f8a",
+                    "size": 1157780,
+                    "url": "https://repo1.maven.org/maven2/org/lwjgl/lwjgl/3.4.0/lwjgl-3.4.0.jar"
+                }
+            },
+            "name": "org.lwjgl:lwjgl:3.4.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "1433680696846f4115965de80e519c361a6520f3",
+                    "size": 7900625,
+                    "url": "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.8/lwjgl3ify-3.0.8-forgePatches.jar"
+                }
+            },
+            "name": "com.github.GTNewHorizons:lwjgl3ify:3.0.8:forgePatches"
+        },
+        {
+            "name": "net.minecraftforge:forge:1.7.10-10.13.4.1614-1.7.10:universal",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "com.typesafe.akka:akka-actor_2.11:2.3.3",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "com.typesafe:config:1.2.1",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang:scala-actors-migration_2.11:1.1.0",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang:scala-compiler:2.11.1",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang.plugins:scala-continuations-library_2.11:1.0.2",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang.plugins:scala-continuations-plugin_2.11.1:1.0.2",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang:scala-library:2.11.1",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang:scala-parser-combinators_2.11:1.0.1",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang:scala-reflect:2.11.1",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang:scala-swing_2.11:1.0.1",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "org.scala-lang:scala-xml_2.11:1.0.2",
+            "url": "https://maven.minecraftforge.net/"
+        },
+        {
+            "name": "lzma:lzma:0.0.1"
+        },
+        {
+            "name": "com.google.guava:guava:17.0"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "36e8b5d975f034341c268acf42af69c74f0204e0",
+                    "size": 5518,
+                    "url": "https://meta.polymc.org/v1/maven/io/github/jackofnonetrades/multi3ify-bootstrap/010cd78fa19cce95/multi3ify-bootstrap-010cd78fa19cce95.jar"
+                }
+            },
+            "name": "io.github.jackofnonetrades:multi3ify-bootstrap:010cd78fa19cce95"
+        }
+    ],
+    "mainClass": "io.github.jackofnonetrades.multi3ify.Bootstrap",
+    "name": "lwjgl3ify",
+    "order": 5,
+    "releaseTime": "2026-01-22T19:03:55+00:00",
+    "requires": [
+        {
+            "equals": "1.7.10",
+            "uid": "net.minecraft"
+        }
+    ],
+    "type": "release",
+    "uid": "io.github.jackofnonetrades.lwjgl3ify",
+    "version": "3.0.8",
+    "volatile": true
+}

@@ -1,0 +1,33 @@
+{
+    "assetIndex": {
+        "id": "1.12",
+        "sha1": "a21e1ded1a24ea1548dd8db0cf30b6acb02655a9",
+        "size": 143136,
+        "totalSize": 129843781,
+        "url": "https://piston-meta.mojang.com/v1/packages/a21e1ded1a24ea1548dd8db0cf30b6acb02655a9/1.12.json"
+    },
+    "formatVersion": 1,
+    "mainJar": {
+        "downloads": {
+            "artifact": {
+                "sha1": "0f275bc1547d01fa5f56ba34bdc87d981ee12daf",
+                "size": 10180113,
+                "url": "https://piston-data.mojang.com/v1/objects/0f275bc1547d01fa5f56ba34bdc87d981ee12daf/client.jar"
+            }
+        },
+        "name": "com.mojang:minecraft:1.12.2:client"
+    },
+    "minecraftArguments": "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userType ${user_type} --versionType ${version_type}",
+    "name": "Minecraft 1.12.2 + Cleanroom",
+    "order": -2,
+    "releaseTime": "2026-12-16T13:33:00+00:00",
+    "requires": [
+        {
+            "equals": "1.12.2-cleanroom-latest",
+            "uid": "net.minecraftforge"
+        }
+    ],
+    "type": "release",
+    "uid": "net.minecraft",
+    "version": "1.12.2"
+}
